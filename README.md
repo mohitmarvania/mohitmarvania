@@ -6,7 +6,7 @@
 
 - 🔭 I am currently a graduate student in Computer science and engineering at **George Mason University**.
 
-- 🤖 I love to train **Machine** and make them **Artificially Intelligent**, and then again make them **Learn Deeply**.
+- 🤖 I love to train **Machine** and make them **Artificially Intelligent**, and then again make them **Learn Deeply** while being **Safe**.
 
 - 🧠 Leetcode -> https://leetcode.com/u/Mohit_Marvania/
 
